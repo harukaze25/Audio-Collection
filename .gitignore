@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Output directories
+clips/
+manifests/
+cache/
+logs/
+metadata/
+out/
+
+# Generated files
+*.wav
+*.mp3
+*.csv
+seen_urls.json
+*.backup
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Keep structure but ignore contents
+!clips/.gitkeep
+!manifests/.gitkeep
+!cache/.gitkeep
+!logs/.gitkeep
+!metadata/.gitkeep
